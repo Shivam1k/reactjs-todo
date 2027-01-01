@@ -2,7 +2,7 @@ import { useState } from "react";
 import { v4 as uuidv4 } from "uuid";
 
 export default function TodoList() {
-  const [todos, setTodos] = useState([
+  const [todos, setTodos] = useState(() => [
     { task: "sample-task", id: uuidv4(), isDone: false },
   ]);
   const [newTodo, setNewTodo] = useState("");
